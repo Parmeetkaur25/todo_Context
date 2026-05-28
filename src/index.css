@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+.app {
+  min-height: 100vh;
+  transition: 0.3s;
+  background: linear-gradient(to right, #f8fbff, #dbeafe);
+  color: #111;
+}
+
+.dark {
+  background: #111827;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: bold;
+}
+
+.theme-btn,
+.login-btn,
+.todo-form button,
+.complete-btn,
+.delete-btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.theme-btn {
+  background: #111827;
+  color: white;
+}
+
+.page {
+  padding: 40px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.login-card,
+.about-card,
+.todo-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.login-card {
+  text-align: center;
+}
+
+.login-btn {
+  margin-top: 20px;
+  background: #2563eb;
+  color: white;
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.todo-form input,
+.search-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.todo-form button {
+  background: #10b981;
+  color: white;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.3);
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+.complete-btn {
+  background: #22c55e;
+  color: white;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.count-box {
+  margin-top: 15px;
+  margin-bottom: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+.about-card ul {
+  margin-top: 20px;
+  margin-left: 20px;
+}
